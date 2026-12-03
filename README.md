@@ -18,9 +18,9 @@ The projects demonstrate how statistical methods can support evidence-based deci
 [View Project 1](https://github.com/bitrusemmanuel101-rgb/antibiotic-resistance-confidence-intervals)
 
 ## Project 2: Hypothesis Testing
-**Title:** Comparing Antibiotic Resistance Across Groups
+**Title:** Comparing termination rates and average enrollment sizes of phase 3 clinical trials between  Industry and non-industry finded
 
-**Objective:** Investigate whether resistance rates differ significantly across selected regions, bacterial species or time periods.
+**Objective:** Investigate whether phase 3 clinical trials termination rates differ significantly between industry and non-industry funding.
 
 **Techniques:** Hypothesis testing, p-values and statistical significance.
 
